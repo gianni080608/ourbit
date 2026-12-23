@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="../favicon.png"><link rel="stylesheet" href="../style.css"><title>Ourbit – Einladung</title></head><body><main><header><img src="../icon.png" alt=""><a href="../">Ourbit</a></header>
+<h1>Du wurdest zu Ourbit eingeladen 💞</h1>
+<p>Dein Einladungscode / Your invite code:</p>
+<p><span class="code" id="code">–</span></p>
+<p><a class="btn" id="open" href="ourbit://">In Ourbit öffnen / Open in Ourbit</a></p>
+<p class="soft">Noch nicht installiert? Lade Ourbit im App Store, melde dich an und gib den Code ein. / Not installed yet? Get Ourbit from the App Store, sign in and enter the code.</p>
+<script>
+const c=(new URLSearchParams(location.search).get('c')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,12);
+if(c){document.getElementById('code').textContent=c;const u='ourbit://join/'+c;document.getElementById('open').href=u;setTimeout(()=>{location.href=u},300);}
+</script>
+</main></body></html>
